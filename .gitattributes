@@ -1,0 +1,4 @@
+* text=auto
+data-card/OPENCPN.TAG -text
+*.png binary
+*.sh text eol=lf

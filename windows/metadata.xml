@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugin version="1">
+  <name>SendToZeus</name>
+  <version>0.1.5</version>
+  <release>1</release>
+  <summary>Send a route or waypoint to the B&amp;G Zeus using FTP</summary>
+  <api-version>1.20</api-version>
+  <open-source>no</open-source>
+  <author>drj-sym</author>
+  <description>Transfers a GPX route or waypoint to the chartplotter. Import it manually on the Zeus. Does not start navigation.</description>
+  <target>msvc-wx32</target>
+  <target-version>10</target-version>
+  <target-arch>x86</target-arch>
+</plugin>

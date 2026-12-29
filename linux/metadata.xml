@@ -1,0 +1,16 @@
+<plugin version="1">
+  <name>SendToZeus</name>
+  <version>0.1.5</version>
+  <release>0</release>
+  <summary>Send an OpenCPN route or waypoint to a B&amp;G Zeus</summary>
+  <api-version>1.20</api-version>
+  <open-source>false</open-source>
+  <author>drj-sym</author>
+  <source>https://github.com/drj-sym/send-to-zeus</source>
+  <description>Transfers a GPX route or waypoint to the Zeus via FTP for manual import on the chartplotter. Does not activate navigation.</description>
+  <target>debian-arm64</target>
+  <target-version>12</target-version>
+  <target-arch>arm64</target-arch>
+  <tarball-url></tarball-url>
+  <tarball-checksum></tarball-checksum>
+</plugin>
