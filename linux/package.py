@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: CC0-1.0
 """Verify a freshly built native OpenCPN module and package it for local import."""
 
 import gzip
@@ -39,6 +40,7 @@ def verify_elf(host, shared):
 def make_archive(shared, out):
     metadata = Path(__file__).with_name("metadata.xml").read_bytes()
     xml = ET.fromstring(metadata)
+    check(xml.findtext("open-source") == "true", "Expected open-source metadata")
     values = {key: xml.findtext(key) for key in
               ("name", "version", "api-version", "target", "target-version", "target-arch")}
     check(list(values.values()) == ["SendToZeus", "0.1.5", "1.20", "debian-arm64", "12", "arm64"],

@@ -1,4 +1,5 @@
 #!/bin/bash
+# SPDX-License-Identifier: CC0-1.0
 # Build the actual dialog in isolation: no host, transfers or FTP client linked.
 set -euo pipefail
 here=$(cd -- "$(dirname -- "$0")" && pwd)

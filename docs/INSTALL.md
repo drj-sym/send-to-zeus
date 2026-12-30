@@ -24,11 +24,15 @@ On Windows the architecture of **OpenCPN** matters. The x86 plugin is for a 32-b
 
    <img src="images/import.png" alt="Import plugin between Update Plugin Catalog and Settings" width="650">
 
+   *OpenCPN 5.14.2 on Windows. The middle button imports a local package. The left button updates the catalog. [Source](IMAGE-RIGHTS.md)*
+
 3. In the file picker, open your download folder. Select the complete `SendToZeus-…tar.gz` archive and choose **Open**. Follow the prompts. Restart OpenCPN if requested.
 4. Reopen **Options → Plugins**, find **SendToZeus** and tick **Enabled**. Click the row to expand it. Confirm the expected version and the **[Imported]** label. For the tested build, the version is **0.1.5**.
 5. Choose **Preferences** to configure your plotter. If the plugin is missing or disabled after a restart, check the package architecture and OpenCPN log before continuing.
 
 ![SendToZeus 0.1.5 imported and enabled in the Windows plugin manager](images/manager.png)
+
+*OpenCPN 5.14.2. The imported label identifies the installation method. Check Enabled separately on the right. [Source](IMAGE-RIGHTS.md)*
 
 ## Prepare a data card
 
@@ -44,6 +48,8 @@ Keep the marker there even if you later change the upload folder. A missing or i
 ## Set the destination
 
 <img src="images/preferences.png" width="510" alt="Preferences with device ZEUS, SD Card - Slot 1 and destination folder OpenCPN">
+
+*SendToZeus 0.1.5 on Windows. The slot belongs in Storage. Only the folder name goes in the next field. [Source](IMAGE-RIGHTS.md)*
 
 | Field | What to enter |
 | --- | --- |

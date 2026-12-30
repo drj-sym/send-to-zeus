@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: CC0-1.0
 // Standalone test executable. Including the implementation keeps the ephemeral
 // loopback port and deterministic filename out of the public plugin interface.
 #include "../src/transfer.cpp"

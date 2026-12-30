@@ -1,4 +1,5 @@
 #!/bin/bash
+# SPDX-License-Identifier: CC0-1.0
 # Native build for the Debian 12 arm64 OpenCPN Plugin Manager.
 set -euo pipefail
 export LC_ALL=C

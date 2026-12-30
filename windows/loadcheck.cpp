@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: CC0-1.0
 // Test Win32 DLL loading only. No OpenCPN application or plugin callbacks run.
 #define _WIN32_WINNT 0x0A00
 #include <windows.h>

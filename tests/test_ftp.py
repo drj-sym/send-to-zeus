@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: CC0-1.0
 """Run with python3 test_ftp.py. Only loopback sockets and synthetic data."""
 import os
 from pathlib import Path

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: CC0-1.0
 """Build the OpenCPN 5.14.2 x86 plugin on Windows. Do not touch the live app."""
 import argparse
 import hashlib
@@ -89,7 +90,7 @@ def validate(plugin, root):
 def package(dll, out):
     meta = (HERE / "metadata.xml").read_bytes()
     xml = ET.fromstring(meta)
-    for field, expected in (("name","SendToZeus"), ("version",VERSION), ("release","1"), ("target","msvc-wx32"),
+    for field, expected in (("open-source","true"), ("name","SendToZeus"), ("version",VERSION), ("release","1"), ("target","msvc-wx32"),
                             ("api-version","1.20"), ("target-version","10"), ("target-arch","x86")):
         if xml.findtext(field) != expected:
             raise ValueError("Invalid metadata: " + field)

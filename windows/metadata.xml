@@ -5,9 +5,9 @@
   <release>1</release>
   <summary>Send a route or waypoint to the B&amp;G Zeus using FTP</summary>
   <api-version>1.20</api-version>
-  <open-source>no</open-source>
+  <open-source>true</open-source>
   <author>drj-sym</author>
-  <description>Transfers a GPX route or waypoint to the chartplotter. Import it manually on the Zeus. Does not start navigation.</description>
+  <description>Transfers a GPX route or waypoint to the chartplotter. Import it manually on the Zeus. Does not start navigation. License: GPL-2.0-or-later.</description>
   <target>msvc-wx32</target>
   <target-version>10</target-version>
   <target-arch>x86</target-arch>

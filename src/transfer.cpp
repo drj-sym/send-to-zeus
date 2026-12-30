@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: CC0-1.0
 #include "transfer.h"
 
 #include <curl/curl.h>

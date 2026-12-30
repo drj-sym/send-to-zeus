@@ -20,6 +20,8 @@ The route sent from the Raspberry Pi appeared as **Test Pi 2203**. The plotter s
 
 ![The imported test route in the Zeus route editor](images/zeus.png)
 
+*B&G Zeus³S 9. Rows 0–2 show the three names above, with distances shown for two legs. [Source](IMAGE-RIGHTS.md)*
+
 These observations refer to the original 0.1.5 test builds. This review copy changes identifying metadata, the GPX creator label, some validation character sets and test fixtures. The rebuilt packages still require another hardware check before distribution.
 
 ## Private rebuild from 4827698

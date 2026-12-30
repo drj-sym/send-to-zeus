@@ -11,7 +11,7 @@ Plan a route in OpenCPN, right-click a leg and choose **Send to Zeus**. The plug
 
 ![A three-point test route after manual import on the Zeus³S 9](docs/images/zeus.png)
 
-*The Zeus route editor after importing the test route from the Raspberry Pi. All three waypoint names appeared in order.*
+*B&G Zeus³S 9 route editor. Compare rows 0–2 with the [test sequence](docs/TESTING.md). The names stayed in order. [Image source](docs/IMAGE-RIGHTS.md)*
 
 ## First transfer
 
@@ -32,8 +32,8 @@ The computer and plotter need a trusted local network and the plotter must offer
 | Check what was tested on real hardware | [Test results](docs/TESTING.md) |
 | Build a plugin archive | [Windows x86](windows/README.md) · [Debian 12 ARM64](linux/README.md) |
 | Understand the background and credits | [Prior work and acknowledgements](docs/CREDITS.md) |
-| Check the proposed license and remaining work | [Release review](docs/REVIEW.md) |
+| Check reuse terms and remaining work | [License](LICENSE) · [Screenshot sources](docs/IMAGE-RIGHTS.md) · [Release review](docs/REVIEW.md) |
 
 ## About this project
 
-SendToZeus is an independent plugin maintained by **drj-sym**. This repository is for publishing maintained versions. It does not accept pull requests or external patches. The intended terms for original project code allow independent forks and redistribution. See the [license review](docs/LICENSE-REVIEW.md) before redistribution.
+SendToZeus is an independent plugin maintained by **drj-sym**. This repository is for publishing maintained versions. It does not accept pull requests or external patches. You may fork and redistribute the plugin under **GPL-2.0-or-later**. Independently reusable original components, including the transfer code and original documentation text, are dedicated under **CC0-1.0**. Screenshots are excluded. See the [license](LICENSE) and [dependency notes](docs/LICENSE-REVIEW.md).

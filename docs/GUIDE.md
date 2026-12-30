@@ -11,11 +11,15 @@ Start with a short test route while stationary. Confirm the selected device and 
 | Right-click the **line between two points**. Choose **Send to Zeus** near the bottom of the route menu. | Right-click the **point itself**. Choose **Send to Zeus** in the waypoint menu. |
 | ![Lower section of the route context menu](images/route.png) | ![Waypoint menu with Send to Zeus below Send to Peer](images/waypoint.png) |
 
+*OpenCPN 5.14.2. The same command appears in both menus. The Waypoint heading on the right identifies a single point. [Sources](IMAGE-RIGHTS.md)*
+
 **Route.** Give the route a name and at least two points. The plugin exports a GPX route with the coordinates and names in their original order. Empty or duplicate point names receive unique replacements. If there is no name conflict, choosing the route command starts the transfer immediately.
 
 **Waypoint.** Check the name in the confirmation dialog. **Send Waypoint Only** writes a single GPX waypoint. **Cancel** is selected by default and stops before connecting. If you wanted the whole route, cancel and right-click a leg instead.
 
 ![Confirmation for the single test waypoint, with Cancel selected](images/confirm.png)
+
+*SendToZeus 0.1.5 on Windows. The outlined Cancel button is the default. Check the point name before choosing the other button. [Source](IMAGE-RIGHTS.md)*
 
 ## If the file already exists
 
@@ -37,6 +41,8 @@ For a first test, use **Keep Both** if you are unsure. Numbering changes only th
 4. For a route, open **Home → Waypoints → Routes** and inspect the imported route. Compare its name, number of points, point names, sequence, positions and legs with your original. Route points may be visible only inside the route. For a single waypoint, check the waypoint list separately.
 
 ![Imported route on the Zeus showing three named points in order](images/zeus.png)
+
+*B&G Zeus³S 9. Read the Waypoint column from row 0 through row 2 to verify the route order. [Source](IMAGE-RIGHTS.md)*
 
 **Transfer verified** means that the file was read back successfully. Import, route checks and any later decision to navigate remain separate steps. Never treat a successful file transfer as a navigation safety check.
 

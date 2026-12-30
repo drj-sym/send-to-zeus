@@ -1,0 +1,34 @@
+SendToZeus 0.1.5
+
+Integrated OpenCPN plugin — GPL-2.0-or-later
+
+The OpenCPN integration in src/plugin.cpp and the combined plugin
+distributed as a DLL or shared object are free software. You may
+redistribute and modify them under the GNU General Public License
+as published by the Free Software Foundation, version 2 or, at your
+option, any later version. The plugin is provided without any warranty,
+including the implied warranties of merchantability and fitness for
+a particular purpose.
+
+Keep the notices and provide the license and corresponding source
+when distributing binaries. The full GPL v2 text is supplied as
+COPYING.txt with the downloads and in the matching source bundle.
+https://opensource.org/license/gpl-2-0
+
+Separately reusable original work — CC0-1.0
+
+To the extent permitted by law, drj-sym dedicates to the public domain
+under CC0 1.0 Universal all rights held in src/transfer.cpp, src/transfer.h,
+the original build, packaging and test files in linux/, windows/ and
+tests/, data-card/OPENCPN.TAG, and the project's original documentation
+text and original diagrams. The terms and fallback license are in
+docs/CC0-1.0.txt. You can reuse those original parts independently,
+including commercially, without credit to drj-sym.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Exceptions
+
+Third-party software, interface headers, notices, license texts, screen
+captures, chart content, logos and trademarks are outside the dedication.
+Their respective rights and conditions remain in effect. No endorsement
+is implied. See docs/LICENSE-REVIEW.md and docs/IMAGE-RIGHTS.md.

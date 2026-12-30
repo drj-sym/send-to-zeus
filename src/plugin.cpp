@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Free software under GPL version 2 or later, without warranty. See LICENSE.
 // SendToZeus - OpenCPN API 1.20. No peer service or navigation commands.
 #include <wx/wx.h>
 #include <wx/fileconf.h>

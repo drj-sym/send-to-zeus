@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: CC0-1.0
 #include <wx/wx.h>
 #include <wx/uiaction.h>
 #include <wx/modalhook.h>
