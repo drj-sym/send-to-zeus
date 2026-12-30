@@ -36,4 +36,4 @@ The computer and plotter need a trusted local network and the plotter must offer
 
 ## About this project
 
-SendToZeus is an independent plugin maintained by **drj-sym**. This repository is for publishing maintained versions. It does not accept pull requests or external patches. The intended terms for original project code allow independent forks and redistribution. See the [license review](docs/REVIEW.md) before redistribution.
+SendToZeus is an independent plugin maintained by **drj-sym**. This repository is for publishing maintained versions. It does not accept pull requests or external patches. The intended terms for original project code allow independent forks and redistribution. See the [license review](docs/LICENSE-REVIEW.md) before redistribution.

@@ -20,7 +20,13 @@ The route sent from the Raspberry Pi appeared as **Test Pi 2203**. The plotter s
 
 ![The imported test route in the Zeus route editor](images/zeus.png)
 
-These observations refer to the original 0.1.5 test builds. This review copy changes identifying metadata, the GPX creator label, some validation character sets and test fixtures. It requires fresh builds and another hardware check before distribution.
+These observations refer to the original 0.1.5 test builds. This review copy changes identifying metadata, the GPX creator label, some validation character sets and test fixtures. The rebuilt packages still require another hardware check before distribution.
+
+## Private rebuild from 4827698
+
+- Windows x86 passed the architecture, import and loader checks. The loader resolved both entry points and unloaded the DLL. It did not initialize the plugin.
+- On Debian 12 ARM64, 48 host symbols, seven dialog cases and the loopback FTP test passed. The isolated command-line import produced a byte-identical library and version 0.1.5, but left the import XML empty. The standalone loader failed because the command-line executable lacks `AddCanvasContextMenuItemExt`. OpenCPN 5.14.2 itself exports that symbol. Its log and process mappings confirmed that it loaded the library.
+- Use the [graphical importer](INSTALL.md). Neither rebuilt archive has completed the graphical installation and chartplotter checks listed above.
 
 ## What remains unverified
 
