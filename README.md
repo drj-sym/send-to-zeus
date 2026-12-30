@@ -13,6 +13,12 @@ Plan a route in OpenCPN, right-click a leg and choose **Send to Zeus**. The plug
 
 *B&G Zeus³S 9 route editor. Compare rows 0–2 with the [test sequence](docs/TESTING.md). The names stayed in order. [Image source](docs/IMAGE-RIGHTS.md)*
 
+## Suggestions and questions
+
+[Leave a message or suggest an improvement](https://github.com/drj-sym/send-to-zeus/issues/new?template=feedback.md) with your GitHub account. You can also [read existing issues](https://github.com/drj-sym/send-to-zeus/issues) and add a comment.
+
+Everyone with repository access can read issues. They may become public. Keep personal details, coordinates, GPX files and network addresses out of your post.
+
 ## First transfer
 
 1. [Install the plugin](docs/INSTALL.md) and enable **SendToZeus** in **Options → Plugins**.
