@@ -4,9 +4,7 @@
 
 ## Choose the plugin archive
 
-**Review status:** No release has been published. The following steps apply once the packages are available, or if you have built a matching package yourself.
-
-Open [GitHub Releases](https://github.com/drj-sym/send-to-zeus/releases), select a version and expand **Assets**. Download **one** plugin archive for your OpenCPN installation. These are the expected filenames for 0.1.5.
+Open [GitHub Releases](https://github.com/drj-sym/send-to-zeus/releases), select a version and expand **Assets**. Download **one** plugin archive for your OpenCPN installation. Use these filenames for 0.1.5.
 
 | OpenCPN installation | Plugin archive |
 | --- | --- |

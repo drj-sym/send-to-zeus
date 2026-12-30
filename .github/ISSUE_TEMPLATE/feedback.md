@@ -3,7 +3,7 @@ name: Suggest an improvement or leave a message
 about: Share an idea, ask a question or describe a problem with SendToZeus.
 ---
 
-Everyone with repository access can read this message. It may become public.
+This message and all replies will be public.
 Please leave out personal details, coordinates, GPX files, network addresses and unredacted logs or screenshots.
 
 **Your message**

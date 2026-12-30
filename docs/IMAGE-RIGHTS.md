@@ -1,6 +1,6 @@
 # Screenshot sources and use
 
-These seven cropped captures were made during project testing. They are retained for private review. They are excluded from the project's CC0 dedication and plugin license. No third-party permission to republish the images has been established. The downloadable plugin packages and the separate matching source bundle contain no screenshots.
+These seven cropped captures were made during project testing. They illustrate specific steps and observations in this guide. They are excluded from the project's CC0 dedication and plugin license. No third-party permission to republish the images has been established. The downloadable plugin packages and the separate matching source bundle contain no screenshots.
 
 | Capture | Interface shown | What the reader should check |
 | --- | --- | --- |
@@ -20,4 +20,4 @@ The figures explain specific controls or provide evidence of an observed test re
 
 Under German law, a quotation may be possible if the material was lawfully published and the specific purpose justifies the excerpt. Review the purpose, extent, changes and source identification for each use under [section 51](https://www.gesetze-im-internet.de/urhg/__51.html), [section 62](https://www.gesetze-im-internet.de/urhg/__62.html) and [section 63](https://www.gesetze-im-internet.de/urhg/__63.html) of the Copyright Act. This rationale does not establish a general right to distribute standalone images.
 
-Before making the repository public, confirm a valid basis for each public use, including raw files and repository history, or obtain the relevant permissions. Do not treat the interface licenses as blanket permission for third-party artwork or charts.
+Before reusing these captures, confirm a valid basis for each public use, including raw files and repository history, or obtain the relevant permissions. Do not treat the interface licenses as blanket permission for third-party artwork or charts.

@@ -6,8 +6,9 @@ Plan a route in OpenCPN, right-click a leg and choose **Send to Zeus**. The plug
 
 **Tested with OpenCPN 5.14.2 and a B&G Zeus³S 9** on Windows and Raspberry Pi. [See the hardware tests and limits](docs/TESTING.md).
 
-> **0.1.5 · Private review draft**
-> This repository contains source code and documentation. No installable packages have been released here. [Choosing the right download and importing it into OpenCPN](docs/INSTALL.md)
+> **[Download SendToZeus 0.1.5](https://github.com/drj-sym/send-to-zeus/releases/tag/v0.1.5)** for Windows x86 or Raspberry Pi (Debian 12 ARM64). [Install the plugin](docs/INSTALL.md) without extracting the archive.
+>
+> The hardware tests used earlier builds of 0.1.5. The downloadable rebuilds passed loader checks and still need repeat testing on the plotter. [Test details](docs/TESTING.md)
 
 ![A three-point test route after manual import on the Zeus³S 9](docs/images/zeus.png)
 
@@ -17,7 +18,7 @@ Plan a route in OpenCPN, right-click a leg and choose **Send to Zeus**. The plug
 
 [Leave a message or suggest an improvement](https://github.com/drj-sym/send-to-zeus/issues/new?template=feedback.md) with your GitHub account. You can also [read existing issues](https://github.com/drj-sym/send-to-zeus/issues) and add a comment.
 
-Everyone with repository access can read issues. They may become public. Keep personal details, coordinates, GPX files and network addresses out of your post.
+Issues and comments are public. Keep personal details, coordinates, GPX files and network addresses out of your post.
 
 ## First transfer
 
