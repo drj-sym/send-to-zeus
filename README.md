@@ -1,34 +1,48 @@
-# SendToZeus plugin for OpenCPN
+# SendToZeus for OpenCPN
 
-**Send routes and waypoints from OpenCPN to a B&G Zeus³S.**
+**Send a route or a single waypoint from OpenCPN to your B&G Zeus³S over your boat’s local network.**
 
-Plan a route in OpenCPN, right-click a leg and choose **Send to Zeus**. The plugin writes a GPX file to the chartplotter over the local network and reads it back to verify the transfer. Import the file on the Zeus when you are ready. You can also send a single waypoint.
+Suppose you’ve just plotted tomorrow’s passage on your laptop. With SendToZeus, you can leave the SD card in the plotter. Right-click a leg of your route in OpenCPN, choose **Send to Zeus**, then import the file at the helm. Just want to save a favourite anchorage? Right-click its waypoint instead.
 
-**Tested with OpenCPN 5.14.2 and a B&G Zeus³S 9** on Windows and Raspberry Pi. [See the hardware tests and limits](docs/TESTING.md).
+[Download 0.1.5](https://github.com/drj-sym/send-to-zeus/releases/tag/v0.1.5) · [Install with screenshots](docs/INSTALL.md) · [Share feedback](https://github.com/drj-sym/send-to-zeus/issues/new?template=feedback.md)
 
-> **[Download SendToZeus 0.1.5](https://github.com/drj-sym/send-to-zeus/releases/tag/v0.1.5)** for Windows x86 or Raspberry Pi (Debian 12 ARM64). [Install the plugin](docs/INSTALL.md) without extracting the archive.
->
-> The hardware tests used earlier builds of 0.1.5. The downloadable rebuilds passed loader checks and still need repeat testing on the plotter. [Test details](docs/TESTING.md)
+## A thank you to the sailing community
 
-![A three-point test route after manual import on the Zeus³S 9](docs/images/zeus.png)
+This plugin grew out of a question many of us have asked. How do you get a route from OpenCPN onto a Zeus without carrying a card back and forth?
 
-*B&G Zeus³S 9 route editor. Compare rows 0–2 with the [test sequence](docs/TESTING.md). The names stayed in order. [Image source](docs/IMAGE-RIGHTS.md)*
+Thank you to **Kees (merrimac)**, **CyKlop**, **Steve (stevead)** and **Jay P** for sharing what worked, and what went wrong, in the [Cruisers Forum discussion on sending OpenCPN routes to a B&G Zeus](https://www.cruisersforum.com/forums/f134/opencpn-routes-to-b-and-g-zeus3-mfd-237668.html). Their examples showed how to reach the plotter over FTP, transfer GPX files and spot problems with storage folders.
 
-## Suggestions and questions
+Thanks also to the **OpenCPN contributors**, **Warren Holybee** for [GPX Export](https://github.com/wholybee/gpx_export_pi/releases/tag/v0.3.7) and **Zach Hoeken** for documenting [another way to exchange routes with Navico plotters](https://github.com/hoeken/signalk-navico-routes). **Claude (Anthropic)** and **Codex (OpenAI)** helped develop SendToZeus as AI coding assistants. [More about the people, projects and forum posts](docs/CREDITS.md)
 
-[Leave a message or suggest an improvement](https://github.com/drj-sym/send-to-zeus/issues/new?template=feedback.md) with your GitHub account. You can also [read existing issues](https://github.com/drj-sym/send-to-zeus/issues) and add a comment.
+## What happens when you choose Send to Zeus?
 
-Issues and comments are public. Keep personal details, coordinates, GPX files and network addresses out of your post.
+| What you want to send | Where to right-click | What the Zeus receives |
+| --- | --- | --- |
+| Tomorrow’s route | The line between two waypoints | One GPX route with the points in sailing order |
+| A single anchorage or meeting point | The waypoint itself, then confirm **Send Waypoint Only** | One GPX waypoint, even if the point belongs to a route |
 
-## First transfer
+SendToZeus creates the GPX file for you, checks the marker on your selected data card and transfers the file using GoFree FTP. It then reads the file back and compares it with the original. If the filename already exists, you can **Keep Both**, **Replace** or **Cancel**. For example, keeping both versions of `Harbor_Run.gpx` gives the new file a name such as `Harbor_Run_01.gpx`.
 
-1. [Install the plugin](docs/INSTALL.md) and enable **SendToZeus** in **Options → Plugins**.
-2. [Prepare a separate SD data card](docs/INSTALL.md#prepare-a-data-card). Never use a card containing navigation charts.
-3. In **Preferences**, select the correct card slot, test the connection and save the destination.
-4. [Send a route or one waypoint](docs/GUIDE.md). On the Zeus, open **Home → Storage**, select the GPX file and choose **Import**.
-5. Check every waypoint and leg against your original plan before using the route.
+**On the Zeus**, open **Home → Storage**, select the file on the card and choose **Import**. A verified transfer tells you the file arrived intact. You still decide when to import it and whether to navigate. Check the positions and every leg against your plan before use. SendToZeus never starts navigation or controls the autopilot.
 
-The computer and plotter need a trusted local network and the plotter must offer GoFree FTP. No bridge, Signal K server, pairing PIN or Python installation is needed to run a built plugin. FTP is unencrypted. The plugin neither activates navigation nor controls an autopilot.
+![Three named waypoints in the B&G Zeus³S 9 route editor](docs/images/zeus.png)
+
+*Here’s what our Raspberry Pi test looked like on the Zeus³S 9. Rows 0–2 show Pi Mole, Pi Sand and Pi Bake in the same order as in OpenCPN. [Image source](docs/IMAGE-RIGHTS.md)*
+
+## Try it on your boat
+
+1. [Download the plugin](https://github.com/drj-sym/send-to-zeus/releases/tag/v0.1.5) for **32-bit OpenCPN on Windows** or **Raspberry Pi running Debian 12 ARM64**. Leave the `.tar.gz` file compressed. In OpenCPN, choose **Options → Plugins → Import plugin…** and enable SendToZeus.
+2. [Prepare a dedicated SD data card](docs/INSTALL.md#prepare-a-data-card) with `OpenCPN/OPENCPN.TAG`. **Never use a chart card.** Once prepared, the card can stay in the plotter.
+3. Connect the computer and Zeus to a trusted local network. In **Preferences**, choose the card slot, select **Test Connection** and save the destination. GoFree FTP is unencrypted. You don’t need a separate server or a Signal K installation.
+4. Try a short test route while stationary. [Follow the illustrated guide](docs/GUIDE.md) to send it, import it and check the result. You can also list and delete transferred files in **Preferences**. Deleting a GPX file leaves any previously imported route on the Zeus.
+
+**Tested with OpenCPN 5.14.2 and a B&G Zeus³S 9** using Windows and Raspberry Pi. The original 0.1.5 builds were tested on the plotter. The downloadable rebuilds passed loader checks. A repeat test on the plotter is still outstanding. [Full test results and limitations](docs/TESTING.md)
+
+## How did it work for you?
+
+[Open an issue to share feedback or ask a question](https://github.com/drj-sym/send-to-zeus/issues/new?template=feedback.md) with your GitHub account. We’d love to hear which plotter you tried and what would make your next transfer easier. You can also [comment on existing issues](https://github.com/drj-sym/send-to-zeus/issues).
+
+Comments are public. Please leave out personal details, coordinates, GPX files and network addresses.
 
 ## Documentation
 
@@ -43,4 +57,4 @@ The computer and plotter need a trusted local network and the plotter must offer
 
 ## About this project
 
-SendToZeus is an independent plugin maintained by **drj-sym**. This repository is for publishing maintained versions. It does not accept pull requests or external patches. You may fork and redistribute the plugin under **GPL-2.0-or-later**. Independently reusable original components, including the transfer code and original documentation text, are dedicated under **CC0-1.0**. Screenshots are excluded. See the [license](LICENSE) and [dependency notes](docs/LICENSE-REVIEW.md).
+SendToZeus is an independent plugin maintained by **drj-sym**. Questions and suggestions are welcome. Maintenance stays with drj-sym, and pull requests are disabled. You may fork and redistribute the plugin under **GPL-2.0-or-later**. Independently reusable original components, including the transfer code and original documentation text, are dedicated under **CC0-1.0**. Screenshots are excluded. See the [license](LICENSE) and [dependency notes](docs/LICENSE-REVIEW.md).

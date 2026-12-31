@@ -20,3 +20,7 @@ Thanks to the contributors to [OpenCPN routes to B&G Zeus3 MFD](https://www.crui
 - **The OpenCPN contributors** — the 5.14.2 sources show how [the context menu passes the selected object](https://github.com/OpenCPN/OpenCPN/blob/Release_5.14.2/gui/src/canvas_menu.cpp#L2001-L2029) and how [plugins retrieve route data](https://github.com/OpenCPN/OpenCPN/blob/Release_5.14.2/gui/src/ocpn_plugin_gui.cpp#L1549-L1571).
 
 These acknowledgements describe research and prior work. They do not imply endorsement or responsibility for SendToZeus. The linked publications and projects retain their own terms.
+
+## Development assistance
+
+Thank you to **Claude** (Anthropic) and **Codex** (OpenAI) for assisting with development. Both are AI coding assistants. **drj-sym** maintains the plugin and decides what goes into each release.
