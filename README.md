@@ -4,11 +4,9 @@
 
 Suppose you’ve just plotted tomorrow’s passage on your laptop. With SendToZeus, you can leave the SD card in the plotter. Right-click a leg of your route in OpenCPN, choose **Send to Zeus**, then import the file at the helm. Just want to save a favourite anchorage? Right-click its waypoint instead.
 
-[Download 0.1.5](https://github.com/drj-sym/send-to-zeus/releases/tag/v0.1.5) · [Install with screenshots](docs/INSTALL.md) · [Share feedback](https://github.com/drj-sym/send-to-zeus/issues/new?template=feedback.md)
+[Download 0.1.5](https://github.com/drj-sym/send-to-zeus/releases/tag/v0.1.5) · [Install with screenshots](docs/INSTALL.md) · [Leave a comment](https://github.com/drj-sym/send-to-zeus/issues/1)
 
-## A thank you to the sailing community
-
-This plugin grew out of a question many of us have asked. How do you get a route from OpenCPN onto a Zeus without carrying a card back and forth?
+## Thank you to the Cruisers Forum community
 
 Thank you to **Kees (merrimac)**, **CyKlop**, **Steve (stevead)** and **Jay P** for sharing what worked, and what went wrong, in the [Cruisers Forum discussion on sending OpenCPN routes to a B&G Zeus](https://www.cruisersforum.com/forums/f134/opencpn-routes-to-b-and-g-zeus3-mfd-237668.html). Their examples showed how to reach the plotter over FTP, transfer GPX files and spot problems with storage folders.
 
@@ -40,7 +38,9 @@ SendToZeus creates the GPX file for you, checks the marker on your selected data
 
 ## How did it work for you?
 
-[Open an issue to share feedback or ask a question](https://github.com/drj-sym/send-to-zeus/issues/new?template=feedback.md) with your GitHub account. We’d love to hear which plotter you tried and what would make your next transfer easier. You can also [comment on existing issues](https://github.com/drj-sym/send-to-zeus/issues).
+[Join the conversation](https://github.com/drj-sym/send-to-zeus/issues/1) with your GitHub account. Scroll down to **Add a comment** and tell us what you tried. Did you send a whole route or a single waypoint? What would make the next transfer easier?
+
+If something went wrong, you can also [report a problem in a separate issue](https://github.com/drj-sym/send-to-zeus/issues/new?template=feedback.md) so we can follow up.
 
 Comments are public. Please leave out personal details, coordinates, GPX files and network addresses.
 
